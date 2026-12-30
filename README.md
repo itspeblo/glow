@@ -4,7 +4,7 @@
 <h1 align="center">Glow · 光迹</h1>
 <p align="center">macOS 鼠标拖尾与点击提示</p>
 <p align="center">
-  <a href="#安装">安装</a> · <a href="#使用">使用</a> · <a href="README.en.md">English</a>
+  <a href="https://github.com/itspeblo/glow/releases/latest/download/Glow-macOS.zip"><b>下载 macOS 版</b></a> · <a href="#使用">使用</a> · <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
@@ -13,7 +13,16 @@
 
 ## 安装
 
-需要 macOS 14 及以上版本，以及支持 Swift 6 的 Xcode 或 Command Line Tools。
+[**下载 Glow-macOS.zip**](https://github.com/itspeblo/glow/releases/latest/download/Glow-macOS.zip) · macOS 14+ · Apple 芯片和 Intel 通用
+
+解压后将 `光迹.app` 拖到「应用程序」，双击打开。设置在菜单栏的小箭头里。
+
+这个版本没有 Developer ID 签名，也未经过 Apple 公证。首次打开若提示无法验证开发者，请先确认下载来源和文件完整性，再按 [Apple 的说明](https://support.apple.com/zh-cn/102445)前往「系统设置 → 隐私与安全性」选择「仍要打开」。
+
+<details>
+<summary>从源码编译</summary>
+
+需要支持 Swift 6 的 Xcode 或 Command Line Tools。
 
 ```sh
 git clone https://github.com/itspeblo/glow.git
@@ -22,7 +31,7 @@ cd glow
 open .build/光迹.app
 ```
 
-编译好的 `.build/光迹.app` 可以直接拖到「应用程序」。
+</details>
 
 ## 使用
 
