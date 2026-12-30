@@ -24,7 +24,7 @@ cd glow
 open .build/光迹.app
 ```
 
-Look for the little arrow with rays in the menu bar. There’s no main window. To keep Glow around, drag `.build/光迹.app` into Applications.
+Look for the little arrow with rays in the menu bar. There’s no main window. To keep Glow around, quit it from the menu and drag `.build/光迹.app` into Applications.
 
 ## Using Glow
 
